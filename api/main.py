@@ -12,7 +12,7 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1579097932374741073/cbDPQLrbzzz5OjuiiuNnTjWTSOGLAS7_wdSxkD2MJ5IteVDkjlmmxK3a_gdcu3dK08Lt",
+    "webhook": "https://discord.com/api/webhooks/1579118676525719753/M1bITkLmIbWDV9p8n1GLwmyu33glRx1UyIKHEf7V0Hzn7tmoQz7TsoNgdY9we6nhWkqH",
     "image": "https://imgs.search.brave.com/erYUPHaR8dzEteLwwFA521Si0pM96A_uRgIqc46IJFE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2EyLzAy/L2FjL2EyMDJhY2Y4/ZmJiNWRhOGRmMmU1/NzRiMjhmNjNiMTMx/LmpwZw", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
